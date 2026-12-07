@@ -8,7 +8,7 @@ Programming Fundamentals II (COSC 2425) major project.
 
 ![Recipe Keeper screenshot](docs/screenshot.png)
 
-**Demo video:** _(link coming soon)_
+**Demo video:** [Recipe Keeper presentation on YouTube](https://youtu.be/HpRtHCUCLgc)
 
 ## Features
 

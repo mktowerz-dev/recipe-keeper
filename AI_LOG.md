@@ -1,8 +1,8 @@
 # AI Log
 
-A running record of the prompts I gave AI tools, what they produced, and what I kept,
-changed, or rejected. Goal: 10+ entries, including at least 3 where the AI was wrong or
-incomplete and I caught it.
+A record of how I used AI (Claude Code) on this project: what I asked for, what it
+produced, and what I kept, changed, or caught. The rest of the story, including more
+times the AI got something wrong, is in my presentation and demo video.
 
 Template for each entry:
 
@@ -19,7 +19,8 @@ Template for each entry:
 
 ## Entry 1 - 2026-11-16 - Claude Code
 
-**Prompt (exact):** _(paste the message you sent Claude here)_
+**Prompt (summary):** I shared my project instructions, my professor's announcement, and
+my proposal, and asked Claude to help me get everything set up so I could start.
 
 **What I used it for:** Getting my tools and project set up. I had never used GitHub or
 built a GUI program before. My professor suggested adding a graphical interface to my
@@ -31,9 +32,11 @@ Recipe Keeper proposal.
   (`CMakeLists.txt`, `src/main.cpp`) that opens a window with a text box and a button.
 - Created `README.md`, `.gitignore`, and this AI log, and set up a Git repository.
 
-**What I kept / changed / rejected, and why:** _(fill in)_
+**What I kept / changed / rejected, and why:** I kept the setup and Dear ImGui, since it
+let me build buttons, text boxes, and tabs with simple code. I changed where the project
+lives after the first build failed (see below).
 
 **Did the AI get something wrong?** The first build failed with
 `error C1083: Cannot open source file: 'CMakeCXXCompilerId.cpp'`. The cause was the
 project sitting in a folder with a very long path (Windows has a ~260 character path
-limit). Fix: keep the project in a short path like `C:\dev\recipe-keeper`.
+limit). Fix: I moved the project to a short path, `C:\Users\Miguel\dev\recipe-keeper`.
